@@ -8,7 +8,9 @@ Purpose/Benefits:
 - Without complex yet unnecessary build processes 
 - Easy learning curve, especially for OOP programmers —> potential for standard adoption beyond ES6
 
-- More from rigorous software-engineering principles 
+- More from rigorous software-engineering principles
+- Better cross-platform support, including old browsers (back to older than IE6?) ** mandatory for UN? 
 
 Moving forward:
 - Browser dev tool
+- Ecosystem expansion
