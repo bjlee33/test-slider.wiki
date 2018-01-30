@@ -1,5 +1,3 @@
-Welcome to the test-slider wiki!
-
 Purpose/Benefits:
 
 - React rendering is magic blackbox (i.e., The render method returns a description of what you want to render, and then React takes that description and renders it to the screen.), while CRXJS gives developers fine control over actual rendering, resulting in pixel level accuracy for representing any type of designer’s creativity.
