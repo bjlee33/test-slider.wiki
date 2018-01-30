@@ -1,8 +1,8 @@
-* Rationale of JS from the beginning - " Marc Andreessen, the founder of the Netscape Communications believed that HTML needed a "glue language" that was easy to use by Web designers and part-time programmers to assemble components such as images and plugins, where the code could be written directly in the Web page markup."
+* Rationale of JS from the beginning of its creation back in 1994 - " Marc Andreessen, the founder of the Netscape Communications believed that HTML needed a "glue language" that was easy to use by Web designers and part-time programmers to assemble components such as images and plugins, where the code could be written directly in the Web page markup."
 
-* Rationale of crxJS - With the tremendous growth of JS application space with every growing complexity, now is the time for more rigorous JS without over-engineered tools such as React and such which are still to help make things easier for "Web designers and part-time programmers". The crxJS is using crxOOP to overcome the limitations of Prototype-based OOP of JS, and also crxSecurity module for enhanced cross-platform scripting attack.
+* Rationale of crxJS since 2011 until 2018- With the tremendous growth of JS application space with ever growing computing power of client devices and complexity of target web applications, it is time for more rigorous JS for competent developers, instead of desperately continuing the effort of making things easier for "Web designers and part-time programmers" to write bloated and compromised applications with over-engineered tools such as React, Angular and such.
 
-* Major features of crxJS are summarized as follows:
+* Major features of crxJS which is, in particular, based on crxOOP to overcome the well-known limitations of Prototype-based OOP of JS, and also crxSecurity module for enhanced cross-platform scripting attack, are summarized as follows:
 
    1. Developers can define custom tags (or elements) which are instantiated and specifically accessed and manipulated by JS as the native-HTML tags
    2. Custom tags (or elements) can represent complex layout structures, such as slider in slider.
